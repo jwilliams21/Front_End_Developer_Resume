@@ -5,7 +5,7 @@ export default function Resume() {
   return (
     <main>
         <section>
-            <h1>Josh Williams</h1>
+            <h1 className="text-3xl font-bold text-sky-950 uppercase">Josh Williams</h1>
             <h2>Front-End Developer</h2>
         </section>
 
