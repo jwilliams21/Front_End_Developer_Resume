@@ -8,7 +8,6 @@ export default function Resume() {
   return (
     <div className="min-h-screen py-8 px-4 print:p-0 print:min-h-0">
       <main className="mx-auto w-full max-w-[8.5in] bg-white text-[#121212] px-10 py-8 shadow-md print:max-w-none print:p-0 print:shadow-none text-[9.25pt] leading-[1.35]">
-        {/* Header */}
         <header className="text-center pb-2.5">
           <h1 className="text-[22pt] font-bold tracking-tight leading-none">
             Josh Williams
@@ -17,7 +16,6 @@ export default function Resume() {
             Front-End Developer
           </h2>
 
-          {/* Contact Bar */}
           <div className="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[8.5pt] text-zinc-700">
             <div className="flex items-center gap-1">
               <Mail className="w-3.5 h-3.5 text-zinc-500 shrink-0" />
@@ -69,7 +67,6 @@ export default function Resume() {
           </div>
         </header>
 
-        {/* Summary */}
         <section className="mt-3.5">
           <h3 className="text-[10pt] font-bold uppercase tracking-wider border-b border-zinc-300 pb-0.5 mb-1.5">
             Summary
@@ -85,7 +82,6 @@ export default function Resume() {
           </p>
         </section>
 
-        {/* Technical Skills */}
         <section className="mt-3.5">
           <h3 className="text-[10pt] font-bold uppercase tracking-wider border-b border-zinc-300 pb-0.5 mb-1.5">
             Technical Skills
@@ -105,20 +101,17 @@ export default function Resume() {
           </ul>
         </section>
 
-        {/* Experience */}
         <section className="mt-3.5">
           <h3 className="text-[10pt] font-bold uppercase tracking-wider border-b border-zinc-300 pb-0.5 mb-1.5">
             Experience
           </h3>
 
-          {/* Company Header */}
           <div className="flex items-baseline justify-between gap-2">
             <h4 className="text-[9.5pt] font-bold">
               Standpoint Technologies — Huntersville, NC (Remote since 2020)
             </h4>
           </div>
 
-          {/* Role 1 */}
           <div className="mt-1">
             <div className="flex items-baseline justify-between gap-2 text-[9pt]">
               <p className="font-semibold text-zinc-800">
@@ -156,7 +149,6 @@ export default function Resume() {
             </ul>
           </div>
 
-          {/* Role 2 */}
           <div className="mt-2.5">
             <div className="flex items-baseline justify-between gap-2 text-[9pt]">
               <p className="font-semibold text-zinc-800">Sr. Support Engineer</p>
@@ -185,13 +177,11 @@ export default function Resume() {
           </div>
         </section>
 
-        {/* Projects */}
         <section className="mt-3.5">
           <h3 className="text-[10pt] font-bold uppercase tracking-wider border-b border-zinc-300 pb-0.5 mb-1.5">
             Projects
           </h3>
 
-          {/* Project 1 */}
           <div>
             <div className="flex flex-wrap items-baseline justify-between gap-x-2">
               <h4 className="text-[9.5pt] font-bold">
@@ -221,7 +211,6 @@ export default function Resume() {
             </ul>
           </div>
 
-          {/* Project 2 */}
           <div className="mt-2.5">
             <div className="flex flex-wrap items-baseline justify-between gap-x-2">
               <h4 className="text-[9.5pt] font-bold">
@@ -252,7 +241,6 @@ export default function Resume() {
           </div>
         </section>
 
-        {/* Education */}
         <section className="mt-3.5">
           <h3 className="text-[10pt] font-bold uppercase tracking-wider border-b border-zinc-300 pb-0.5 mb-1.5">
             Education
